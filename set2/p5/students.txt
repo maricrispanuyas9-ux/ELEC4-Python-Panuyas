@@ -1,0 +1,5 @@
+2026-001|Angela Reyes|BSIT 4-C|92.00
+2026_001|Cris Panuyas|BSIT 4-C|90.00
+kim Delos Santos|2026 - 002|BSIT 4-C|92.00
+2026 - 004|Mika Santos|BSIT 4-C|90.00
+2026-006|Hannah Santos|BSIT 4-C|87.00
